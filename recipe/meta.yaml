@@ -3,7 +3,7 @@
 
 package:
   name: r-mmand
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f48c46566364a708f2b320331add1e6c1fb283387e7ba938ed73afb0a5f7948a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
